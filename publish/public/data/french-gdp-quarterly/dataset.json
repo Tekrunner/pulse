@@ -37,7 +37,7 @@
       "type": "DECIMAL(8,2)"
     }
   ],
-  "content_sha256": "55aed1dd4512131f5329440e6fb285db106dde78a69bde69c8119ab73b906fae",
+  "content_sha256": "56228271bd315e2eb772218ad78a92d3f356c5e8041cb8f97253dd504bae75dd",
   "dataset_id": "french-gdp-quarterly",
   "indicators": [
     {
@@ -92,8 +92,8 @@
   "lineage": {
     "input_format": "parquet",
     "quarters": 311,
-    "snapshot_id": "acq-3390f0d7c674e1a0723f48d38c1698d5-a84872fa7c3c",
-    "snapshot_sha256": "a84872fa7c3c12a02b560715c5c6794f529378e3f8f90a4b3233b231cfafebc2"
+    "snapshot_id": "acq-d0baa963e661e647fe7b9a234749c514-5eb4fed942cb",
+    "snapshot_sha256": "5eb4fed942cb18be3c8fd409d125346223af3c92889d2de86eea8d46916fbc43"
   },
   "logical_table": "french_gdp_quarterly",
   "model": {
