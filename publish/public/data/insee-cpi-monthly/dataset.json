@@ -25,7 +25,7 @@
       "type": "DECIMAL(8,1)"
     }
   ],
-  "content_sha256": "115429bfb70356e4114b1720444c826d6bd02a8de56d002c5bfbbe340cf6fd2a",
+  "content_sha256": "8cf1198a5f58a397c36ad619325c5eac6929ce387ae8a760e555812c5dfdbd1f",
   "dataset_id": "insee-cpi-monthly",
   "indicators": [
     {
@@ -72,8 +72,8 @@
       "DATE_JO",
       "LAST_UPDATE"
     ],
-    "snapshot_id": "acq-7feefe4af400ff797d050b65cd449385-e1f79d8f449a",
-    "snapshot_sha256": "e1f79d8f449aac2bdf8bccd7594c209b2d4dc744e27351dbe838f74ce816f73e"
+    "snapshot_id": "acq-84245de5fb9efbc1e67f6d38b514754e-e7a2541b143c",
+    "snapshot_sha256": "e7a2541b143c458e0757501d5daad02ee921881893ff6cd19c2877b954357926"
   },
   "logical_table": "insee_cpi_monthly",
   "model": {
@@ -83,7 +83,7 @@
   "parquet_path": "dataset.parquet",
   "questions": [],
   "represented_period": {
-    "end": "2026-10-01",
+    "end": "2026-11-01",
     "start": "1996-01-01"
   },
   "schema_id": "pulse.dataset",

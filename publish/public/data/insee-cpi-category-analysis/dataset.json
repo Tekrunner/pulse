@@ -132,7 +132,7 @@
       "type": "DECIMAL(8,3)"
     }
   ],
-  "content_sha256": "e92fc1f3c70d0ac1e1d2f8c2c352002c5ed081d4162cf5252d790390d25ca888",
+  "content_sha256": "cc32344221ea4d21fee712551765d3eb7fb3721f5145c71021918387df280685",
   "dataset_id": "insee-cpi-category-analysis",
   "indicators": [
     {
@@ -443,8 +443,8 @@
       "DATE_JO",
       "LAST_UPDATE"
     ],
-    "snapshot_id": "acq-7feefe4af400ff797d050b65cd449385-e1f79d8f449a",
-    "snapshot_sha256": "e1f79d8f449aac2bdf8bccd7594c209b2d4dc744e27351dbe838f74ce816f73e"
+    "snapshot_id": "acq-84245de5fb9efbc1e67f6d38b514754e-e7a2541b143c",
+    "snapshot_sha256": "e7a2541b143c458e0757501d5daad02ee921881893ff6cd19c2877b954357926"
   },
   "logical_table": "insee_cpi_category_analysis",
   "model": {
@@ -454,7 +454,7 @@
   "parquet_path": "dataset.parquet",
   "questions": [],
   "represented_period": {
-    "end": "2026-10-01",
+    "end": "2026-11-01",
     "start": "1998-01-01"
   },
   "schema_id": "pulse.dataset",
