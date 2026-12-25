@@ -32,7 +32,7 @@
       "type": "DECIMAL(10,1)"
     }
   ],
-  "content_sha256": "55a4946541d077189ddb7ec19999dc45c5f42ae888056db274177d17fe1413ce",
+  "content_sha256": "d4f4dd82190d1813c356e8b43ccb423a33369e1429f039157543a3983b14eab5",
   "dataset_id": "french-departement-unemployment",
   "indicators": [
     {
@@ -46,9 +46,9 @@
   ],
   "lineage": {
     "input_format": "parquet",
-    "snapshot_id": "acq-89a0da277cc7057f561fb4346f9c5b52-750558b3e2a8",
-    "snapshot_sha256": "750558b3e2a8b25ade8c1f5fc39cb815fc9b9136fef5ac0af9e51b0aafb3384b",
-    "territory_quarters": 19830
+    "snapshot_id": "acq-6f80e03d0575e122bd19ccd0eb677c3c-c73635ca5813",
+    "snapshot_sha256": "c73635ca5813f42437f7910394333f4ce447c5384d29915d194c4249293a447b",
+    "territory_quarters": 19945
   },
   "logical_table": "french_departement_unemployment",
   "model": {
@@ -93,7 +93,7 @@
     }
   ],
   "represented_period": {
-    "end": "2026-06-30",
+    "end": "2026-09-30",
     "start": "1982-01-01"
   },
   "schema_id": "pulse.dataset",
